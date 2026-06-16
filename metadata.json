@@ -1,0 +1,8 @@
+{
+  "name": "Ilmi Connect",
+  "description": "A global platform connecting students, Islamic learning, community engagement, and educational opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

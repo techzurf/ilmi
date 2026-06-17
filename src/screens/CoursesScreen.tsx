@@ -34,7 +34,7 @@ export const CoursesScreen: React.FC = () => {
       duration: "Flexible",
       level: "All Levels",
       desc: "Quran memorization with strong Tajweed.",
-      color: "from-indigo-600 to-indigo-500"
+      color: "from-teal-600 to-teal-500"
     }
   ];
 

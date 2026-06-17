@@ -22,7 +22,7 @@ const reasons = [
   { title: 'Law Degree', desc: 'Accredited LLB program', bg: 'bg-blue-50', text: 'text-blue-700' },
   { title: 'Scholarships', desc: 'Financial aid available', bg: 'bg-amber-50', text: 'text-amber-700' },
   { title: 'Hostel Facilities', desc: 'Comfortable student living', bg: 'bg-purple-50', text: 'text-purple-700' },
-  { title: 'Career Path', desc: 'Global networking', bg: 'bg-indigo-50', text: 'text-indigo-700' },
+  { title: 'Career Path', desc: 'Global networking', bg: 'bg-teal-50', text: 'text-teal-700' },
 ];
 
 export const HomeScreen: React.FC<HomeScreenProps> = ({ onNavigate }) => {
@@ -61,7 +61,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ onNavigate }) => {
             const Icon = util.icon;
             return (
               <button key={util.id} className="flex flex-col items-center gap-1.5 active:scale-95 transition-transform">
-                <div className="w-[52px] h-[52px] bg-primary rounded-[14px] flex items-center justify-center text-secondary shadow-[0_4px_10px_rgba(15,45,82,0.15)] relative overflow-hidden">
+                <div className="w-[52px] h-[52px] bg-primary rounded-[14px] flex items-center justify-center text-secondary shadow-[0_4px_10px_rgba(15,118,110,0.2)] relative overflow-hidden">
                   <div className="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent"></div>
                   <Icon className="w-6 h-6 relative z-10" strokeWidth={1.75} />
                 </div>
@@ -78,7 +78,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ onNavigate }) => {
       <section className="mb-6">
         <div className="bg-white rounded-2xl shadow-[0_2px_10px_rgba(0,0,0,0.03)] border border-gray-100 p-4">
            <div className="flex items-start gap-4 mb-4">
-              <div className="w-14 h-14 rounded-[14px] bg-gradient-to-br from-secondary to-teal-700 flex items-center justify-center shrink-0 shadow-sm text-white">
+              <div className="w-14 h-14 rounded-[14px] bg-gradient-to-br from-primary to-primary-light flex items-center justify-center shrink-0 shadow-sm text-accent">
                  <BookOpen className="w-7 h-7" />
               </div>
               <div>
@@ -89,7 +89,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ onNavigate }) => {
            <div className="flex gap-2">
               <button 
                 onClick={() => onNavigate('admissions')}
-                className="flex-1 bg-primary text-white text-sm font-semibold py-2.5 rounded-xl shadow-sm active:scale-95 transition-transform"
+                className="flex-1 bg-accent text-primary text-sm font-bold py-2.5 rounded-xl shadow-sm active:scale-95 transition-transform"
               >
                 Apply Now
               </button>

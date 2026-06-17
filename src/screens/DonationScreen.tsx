@@ -5,7 +5,7 @@ export const DonationScreen: React.FC = () => {
   return (
     <div className="max-w-md mx-auto w-full px-4 pt-4 pb-24 space-y-6">
       <div className="text-center space-y-2 pb-2">
-        <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-teal-50 text-secondary mb-1">
+        <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-primary/10 text-primary mb-1">
           <Heart className="w-6 h-6" fill="currentColor" />
         </div>
         <h2 className="font-serif text-2xl font-bold text-gray-900">Support Our Mission</h2>
@@ -37,7 +37,7 @@ export const DonationScreen: React.FC = () => {
           {[
             { title: 'Zakat Fund', desc: 'Eligible contributions for students', icon: Landmark, color: 'text-amber-600', bg: 'bg-amber-50' },
             { title: 'Sponsor a Scholar', desc: 'Cover tuition for a student', icon: GraduationCap, color: 'text-blue-600', bg: 'bg-blue-50' },
-            { title: 'Campus Expansion', desc: 'Sadaqah Jariyah for facilities', icon: Building2, color: 'text-indigo-600', bg: 'bg-indigo-50' },
+            { title: 'Campus Expansion', desc: 'Sadaqah Jariyah for facilities', icon: Building2, color: 'text-teal-600', bg: 'bg-teal-50' },
             { title: 'General Sadaqah', desc: 'Operational and community needs', icon: Heart, color: 'text-teal-600', bg: 'bg-teal-50' }
           ].map((cause, idx) => (
             <button key={idx} className="w-full flex items-center p-3.5 bg-white rounded-[20px] border border-gray-100 shadow-[0_2px_8px_rgba(0,0,0,0.02)] active:scale-[0.98] transition-transform text-left">

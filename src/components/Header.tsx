@@ -7,7 +7,7 @@ export const Header: React.FC = () => {
       <div className="flex justify-between items-center px-4 h-14 max-w-md mx-auto">
         <div className="flex items-center gap-2">
           {/* Logo */}
-          <div className="w-8 h-8 bg-gradient-to-br from-primary to-secondary rounded-[10px] flex items-center justify-center shadow-sm relative overflow-hidden">
+          <div className="w-8 h-8 bg-gradient-to-br from-primary to-primary-light rounded-[10px] flex items-center justify-center shadow-[0_2px_10px_rgba(15,118,110,0.4)] relative overflow-hidden">
             <div className="w-3.5 h-3.5 border-[1.5px] border-white/90 rotate-45 absolute rounded-[2px]"></div>
             <div className="w-3.5 h-3.5 border-[1.5px] border-white/90 absolute rounded-[2px]"></div>
           </div>
@@ -21,7 +21,7 @@ export const Header: React.FC = () => {
             <Bell className="w-5 h-5" />
             <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-accent rounded-full border-2 border-white"></span>
           </button>
-          <button className="w-9 h-9 rounded-full bg-gradient-to-br from-primary to-secondary p-[2px] shadow-sm">
+          <button className="w-9 h-9 rounded-full bg-gradient-to-br from-primary to-primary-light p-[2px] shadow-sm">
             <div className="w-full h-full bg-white rounded-full flex items-center justify-center overflow-hidden">
                <User className="w-5 h-5 text-gray-400 mt-1" />
             </div>

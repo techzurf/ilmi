@@ -33,7 +33,7 @@ export const ProfileScreen: React.FC = () => {
           </div>
           <button 
             onClick={() => setIsLoggedIn(true)}
-            className="w-full py-4 bg-primary active:scale-95 text-white font-bold rounded-[16px] shadow-sm transition-transform"
+            className="w-full py-4 bg-accent active:scale-95 text-primary font-bold rounded-[16px] shadow-sm transition-transform"
           >
             Login
           </button>
@@ -46,7 +46,7 @@ export const ProfileScreen: React.FC = () => {
     <div className="max-w-md mx-auto w-full px-4 pt-4 pb-24 space-y-6">
       {/* Profile Header Card */}
       <div className="bg-white rounded-[24px] p-5 shadow-[0_2px_10px_rgba(0,0,0,0.03)] border border-gray-100 flex items-center gap-4">
-        <div className="w-16 h-16 bg-gradient-to-br from-primary to-secondary rounded-[18px] flex items-center justify-center text-white text-xl font-bold font-serif shadow-sm">
+        <div className="w-16 h-16 bg-gradient-to-br from-primary to-primary-light rounded-[18px] flex items-center justify-center text-accent text-xl font-bold font-serif shadow-sm">
           FA
         </div>
         <div className="flex-1">

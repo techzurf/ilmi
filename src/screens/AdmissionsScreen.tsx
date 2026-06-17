@@ -18,12 +18,12 @@ export const AdmissionsScreen: React.FC = () => {
 
       <div className="bg-white rounded-[20px] p-5 shadow-[0_2px_10px_rgba(0,0,0,0.03)] border border-gray-100">
         <h3 className="font-bold text-sm text-primary mb-5 flex items-center gap-2">
-          <FileText className="w-4 h-4 text-secondary" /> Application Process
+          <FileText className="w-4 h-4 text-primary" /> Application Process
         </h3>
         <div className="space-y-4 relative before:absolute before:inset-0 before:ml-4 before:-translate-x-px before:h-full before:w-[2px] before:bg-gray-100">
           {steps.map((step, idx) => (
             <div key={idx} className="relative flex items-start gap-4">
-              <div className="flex items-center justify-center w-8 h-8 rounded-full border-[3px] border-white bg-surface text-secondary shadow-sm shrink-0 z-10 -ml-1">
+              <div className="flex items-center justify-center w-8 h-8 rounded-full border-[3px] border-white bg-primary text-accent shadow-sm shrink-0 z-10 -ml-1">
                 <span className="font-bold text-[11px]">{idx + 1}</span>
               </div>
               <div className="bg-surface p-3 rounded-xl border border-gray-100 w-full">
